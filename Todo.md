@@ -53,11 +53,10 @@
 쿠키 엑세스 토큰
 
 ### URL
-`GET /todo/unfin`
+`GET /todo`
 	
 ### 요청 쿼리 파라미터
-
-없음
+| complete | boolean | 완료한 것만 가져오기 = true, 미완료 = false |
 
 
 ### 응답
