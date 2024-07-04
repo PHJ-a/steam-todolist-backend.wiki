@@ -58,7 +58,7 @@
 ### 요청 쿼리 파라미터
 | 변수명 | 타입 | 설명 | 필수여부 |
 | --- | --- | --- | --- |
-| complete | boolean | 완료한 것만 가져오기 = true, 미완료 = false | O |
+| complete | boolean | 완료한 것만 가져오기 = true, 미완료 = false | X (없으면 전부) |
 
 
 ### 응답
