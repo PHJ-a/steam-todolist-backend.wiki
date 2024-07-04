@@ -33,7 +33,7 @@
 
 단일 객체
 
-```json
+```javascript
 {
      id: 2,
      start: "2024-07-04T08:51:38.256Z",
@@ -75,7 +75,7 @@
 
 배열 안에 여러 객체
 
-```json
+```javascript
 [
     {
         id: 2,
@@ -120,7 +120,7 @@
 
 객체
 
-```json
+```javascript
 {
     id: 3,
     gameName: "Sid Meier's Civilization VI",
@@ -160,7 +160,7 @@
 
 객체
 
-```json
+```javascript
 {
     id: 3,
 }
