@@ -26,8 +26,8 @@
 | start | date | todo 시작일 |
 | end | date or null | 완료일일, 미완료시 null |
 | isFinished | boolean | 완료는 true |
-| user_id | number | 유저 id ( 스팀아이디 아님 ) |
-| achievement_id | number | 도전과제 아이디 |
+| userId | number | 유저 id ( 스팀아이디 아님 ) |
+| achievementId | number | 도전과제 아이디 |
 
 #### _응답 예시_
 
@@ -39,8 +39,8 @@
      start: "2024-07-04T08:51:38.256Z",
      end: null,
      isFinished: false,
-     user_id: 1,
-     achievement_id: 83
+     userId: 1,
+     achievementId: 83
 }
 ```
 
@@ -68,8 +68,8 @@
 | start | date | todo 시작일 |
 | end | date or null | 완료일일, 미완료시 null |
 | isFinished | boolean | 완료는 true |
-| user_id | number | 유저 id ( 스팀아이디 아님 ) |
-| achievement_id | number | 도전과제 아이디 |
+| userId | number | 유저 id ( 스팀아이디 아님 ) |
+| achievementId | number | 도전과제 아이디 |
 
 #### _응답 예시_
 
@@ -82,8 +82,8 @@
         start: "2024-07-04T08:51:38.256Z",
         end: null,
         isFinished: false,
-        user_id: 1,
-        achievement_id: 83
+        userId: 1,
+        achievementId: 83
     }
 ]
 ```
