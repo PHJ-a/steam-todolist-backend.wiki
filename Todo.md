@@ -14,7 +14,7 @@
 
 ```javascript
 {
-   "id" : 123
+   id : 123
 }
 ```
 
@@ -35,12 +35,12 @@
 
 ```json
 {
-     "id": 2,
-     "start": "2024-07-04T08:51:38.256Z",
-     "end": null,
-     "isFinished": false,
-     "user_id": 1,
-     "achievement_id": 83
+     id: 2,
+     start: "2024-07-04T08:51:38.256Z",
+     end: null,
+     isFinished: false,
+     user_id: 1,
+     achievement_id: 83
 }
 ```
 
@@ -78,12 +78,12 @@
 ```json
 [
     {
-        "id": 2,
-        "start": "2024-07-04T08:51:38.256Z",
-        "end": null,
-        "isFinished": false,
-        "user_id": 1,
-        "achievement_id": 83
+        id: 2,
+        start: "2024-07-04T08:51:38.256Z",
+        end: null,
+        isFinished: false,
+        user_id: 1,
+        achievement_id: 83
     }
 ]
 ```
@@ -122,15 +122,15 @@
 
 ```json
 {
-    "id": 3,
-    "gameName": "Sid Meier's Civilization VI",
-    "gameId": 289070,
-    "achieveName": "NEW_ACHIEVEMENT_4_20",
-    "achieveDescription": "플레이어 정부 변경",
-    "achieveIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/289070/c29e93fd82f9033ea2029b866c5bc29f1813d649.jpg",
-    "start": "2024-07-04T10:04:45.152Z",
-    "achieveId": 84,
-    "completedRate": "74.90"
+    id: 3,
+    gameName: "Sid Meier's Civilization VI",
+    gameId: 289070,
+    achieveName: "NEW_ACHIEVEMENT_4_20",
+    achieveDescription: "플레이어 정부 변경",
+    achieveIcon: "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/289070/c29e93fd82f9033ea2029b866c5bc29f1813d649.jpg",
+    start: "2024-07-04T10:04:45.152Z",
+    achieveId: 84,
+    completedRate: "74.90"
 }
 ```
 
@@ -162,6 +162,48 @@
 
 ```json
 {
-    "id": 3,
+    id: 3,
+}
+```
+
+
+
+
+## Todo 완료하기
+도전과제 중 하나를 골라 Todo를 완료합니다. 
+단 버튼 클릭은 바로 완료 처리가 아니라 스팀에서 현재 유저의 정보를 가져와서 해당도전과제가 완료 되었는지 확인 후 완료합니다.
+
+### 인증
+쿠키 엑세스 토큰
+
+### URL
+`PATCH /todo/:id`
+	
+### 요청 파람
+| 변수명 | 타입 | 설명 |
+| --- | --- | --- |
+| id | number | 도전과제 아이디 |
+
+
+### 응답
+| 변수명 | 타입 | 설명 |
+| --- | --- | --- |
+| id | number | 업데이트된 todo id |
+
+
+#### _응답 예시_
+
+##### 성공
+
+```json
+{
+     id: 2,
+}
+```
+
+##### 실패
+```json
+{
+   msg: '해당 도전과제는 완료 되지 않았습니다. 게임에서 완료 됐는지 확인해주세요.'
 }
 ```
