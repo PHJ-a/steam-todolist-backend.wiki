@@ -1,2 +1,1 @@
-Welcome to the steam-todolist-backend wiki!
-This wiki is used for API documentation!
+이 위키는 API 문서로써 활용되고 있습니다.
