@@ -86,6 +86,7 @@
         "achievement_id": 83
     }
 ]
+```
 
 ## 특정 Todo 가져오기
 지정된 Todo 세부 정보 가져옵니다.
@@ -131,3 +132,4 @@
     "achieveId": 84,
     "completedRate": "74.90"
 }
+```
