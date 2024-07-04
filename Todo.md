@@ -86,3 +86,48 @@
         "achievement_id": 83
     }
 ]
+
+## 특정 Todo 가져오기
+지정된 Todo 세부 정보 가져옵니다.
+
+### 인증
+쿠키 엑세스 토큰
+
+### URL
+`GET /todo/:id`
+	
+### 요청 파람 파라미터
+| 변수명 | 타입 | 설명 |
+| --- | --- | --- |
+| id | number | todo id |
+
+
+### 응답
+| 변수명 | 타입 | 설명 |
+| --- | --- | --- |
+| id | number | todo id |
+| gameName | string | 게임 이름 |
+| gameId | number | 게임 id |
+| achieveName | string | 도전과제 제목 |
+| achieveDescription | string | 도전과제 세부 설명 |
+| achieveIcon | string | 도전과제 아이콘 url |
+| start | Date | todo 시작일 |
+| achieveId | number | 도전과제 id |
+| completedRate | string | 달성율 |
+
+#### _응답 예시_
+
+객체
+
+```json
+{
+    "id": 3,
+    "gameName": "Sid Meier's Civilization VI",
+    "gameId": 289070,
+    "achieveName": "NEW_ACHIEVEMENT_4_20",
+    "achieveDescription": "플레이어 정부 변경",
+    "achieveIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/289070/c29e93fd82f9033ea2029b866c5bc29f1813d649.jpg",
+    "start": "2024-07-04T10:04:45.152Z",
+    "achieveId": 84,
+    "completedRate": "74.90"
+}
