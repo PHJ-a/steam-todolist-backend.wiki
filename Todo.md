@@ -114,7 +114,7 @@
 | achieveIcon | string | 도전과제 아이콘 url |
 | start | Date | todo 시작일 |
 | achieveId | number | 도전과제 id |
-| completedRate | string | 달성율 |
+| completedRate | string | 달성율(소숫점 두자리) |
 
 #### _응답 예시_
 
