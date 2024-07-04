@@ -143,7 +143,7 @@
 쿠키 엑세스 토큰
 
 ### URL
-`Delete /todo/:id`
+`DELETE /todo/:id`
 	
 ### 요청 파람
 | 변수명 | 타입 | 설명 |
