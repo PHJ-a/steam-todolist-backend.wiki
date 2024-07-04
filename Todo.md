@@ -1,15 +1,22 @@
-## 미완료 Todo 가져오기
-현재 진행중인 미완료 Todo를 가져옵니다.
+## Todo 생성하기
+도전과제중 하나를 골라 Todo를 생성합니다.
 
 ### 인증
 쿠키 엑세스 토큰
 
 ### URL
-`GET /todo/unfin`
+`POST /todo`
 	
-### 요청 쿼리 파라미터
+### 요청 바디
+| 변수명 | 타입 | 설명 |
+| --- | --- | --- |
+| id | number | 도전과제 아이디 |
 
-없음
+```javascript
+{
+   "id" : 123
+}
+```
 
 
 ### 응답
@@ -24,22 +31,20 @@
 
 #### _응답 예시_
 
-배열 안에 여러 객체
+단일 객체
 
 ```json
-[
-    {
-        "id": 2,
-        "start": "2024-07-04T08:51:38.256Z",
-        "end": null,
-        "isFinished": false,
-        "user_id": 1,
-        "achievement_id": 83
-    }
-]
+{
+     "id": 2,
+     "start": "2024-07-04T08:51:38.256Z",
+     "end": null,
+     "isFinished": false,
+     "user_id": 1,
+     "achievement_id": 83
+}
+```
 
 
-___
 
 ## 미완료 Todo 가져오기
 현재 진행중인 미완료 Todo를 가져옵니다.
