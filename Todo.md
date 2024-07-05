@@ -22,7 +22,7 @@
 ### 응답
 | 변수명 | 타입 | 설명 |
 | --- | --- | --- |
-| id | number | todo id |
+| todoId | number | todo id |
 | start | date | todo 시작일 |
 | end | date or null | 완료일일, 미완료시 null |
 | isFinished | boolean | 완료는 true |
@@ -35,7 +35,7 @@
 
 ```javascript
 {
-     id: 2,
+     todoId: 2,
      start: "2024-07-04T08:51:38.256Z",
      end: null,
      isFinished: false,
@@ -64,12 +64,14 @@
 ### 응답
 | 변수명 | 타입 | 설명 |
 | --- | --- | --- |
-| id | number | todo id |
+| todoId | number | todo id |
 | start | date | todo 시작일 |
 | end | date or null | 완료일일, 미완료시 null |
 | isFinished | boolean | 완료는 true |
-| userId | number | 유저 id ( 스팀아이디 아님 ) |
-| achievementId | number | 도전과제 아이디 |
+| achieveId | number | 도전과제 아이디 |
+| achieveName | string | 도전과제 이름 |
+| gameId | number | 도전과제의 게임 아이디 |
+| gameName | string | 도전과제의 게임 이름 | 
 
 #### _응답 예시_
 
@@ -77,13 +79,15 @@
 
 ```javascript
 [
-    {
-        id: 2,
-        start: "2024-07-04T08:51:38.256Z",
-        end: null,
-        isFinished: false,
-        userId: 1,
-        achievementId: 83
+   {
+        "todoId": 4,
+        "start": "2024-07-05T10:39:50.218Z",
+        "end": null,
+        "isFinished": false,
+        "achieveId": 107,
+        "achieveName": "최후의 생존자",
+        "gameId": 578080,
+        "gameName": "PUBG: BATTLEGROUNDS"
     }
 ]
 ```
@@ -106,15 +110,18 @@
 ### 응답
 | 변수명 | 타입 | 설명 |
 | --- | --- | --- |
-| id | number | todo id |
-| gameName | string | 게임 이름 |
-| gameId | number | 게임 id |
-| achieveName | string | 도전과제 제목 |
-| achieveDescription | string | 도전과제 세부 설명 |
-| achieveIcon | string | 도전과제 아이콘 url |
-| start | Date | todo 시작일 |
-| achieveId | number | 도전과제 id |
-| completedRate | string | 모든 유저의 도전과제 완료율(소숫점 두자리) |
+| todoId | number | todo id |
+| start | date | todo 시작일 |
+| end | date or null | 완료일일, 미완료시 null |
+| isFinished | boolean | 완료는 true |
+| achieveId | number | 도전과제 아이디 |
+| achieveName | string | 도전과제 이름 |
+| gameId | number | 도전과제의 게임 아이디 |
+| gameName | string | 도전과제의 게임 이름 |
+| achieveTag | string | 도전과제 tag |
+| achieveDescription | string | 도전과제 조건 |
+| achieveIcon | string | 도전과제 이미지 url |
+| completedRate | string | 도전과제 달성률 소숫점 2자리 |
 
 #### _응답 예시_
 
@@ -122,15 +129,18 @@
 
 ```javascript
 {
-    id: 3,
-    gameName: "Sid Meier's Civilization VI",
-    gameId: 289070,
-    achieveName: "춤 없는 혁명",
-    achieveDescription:"플레이어 정부 변경",
-    achieveIcon: "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/289070/c29e93fd82f9033ea2029b866c5bc29f1813d649.jpg",
-    start: "2024-07-04T10:04:45.152Z",
-    achieveId: 84,
-    completedRate: "74.90"
+    "todoId: 4,
+    "start": "2024-07-05T10:39:50.218Z",
+    "end": null,
+    "isFinished": false,
+    "achieveId": 107,
+    "achieveName": "최후의 생존자",
+    "gameId": 578080,
+    "gameName": "PUBG: BATTLEGROUNDS",
+    "achieveTag": "ACHIVE000",
+    "achieveDescription": "1위를 10회 달성하십시오.",
+    "achieveIcon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/578080/6fe6eb30662d0d10b2a53e3c58aa503bd7b34d02.jpg",
+    "completedRate": "20.32"
 }
 ```
 
@@ -154,7 +164,7 @@
 ### 응답
 | 변수명 | 타입 | 설명 |
 | --- | --- | --- |
-| id | number | 삭제된 todo id |
+| todoId | number | 삭제된 todo id |
 
 #### _응답 예시_
 
@@ -162,7 +172,7 @@
 
 ```javascript
 {
-    id: 3,
+    todoId: 3,
 }
 ```
 
@@ -188,7 +198,7 @@
 ### 응답
 | 변수명 | 타입 | 설명 |
 | --- | --- | --- |
-| id | number | 업데이트된 todo id |
+| todoId | number | 업데이트된 todo id |
 
 
 #### _응답 예시_
@@ -197,13 +207,13 @@
 
 ```javascript
 {
-     id: 2,
+     todoId: 2,
 }
 ```
 
 ##### 실패
 ```javascript
 {
-   msg: '해당 도전 과제는 완료되지 않았습니다. 게임에서 완료됐는지 확인해 주세요.'
+   msg: "해당 도전과제가 완료되지 않았습니다. 게임에서 완료되었는지 확인해주세요."
 }
 ```
