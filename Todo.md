@@ -109,6 +109,7 @@
 | id | number | todo id |
 | gameName | string | 게임 이름 |
 | gameId | number | 게임 id |
+| achieveTag | string | 도전과제 apiname |
 | achieveName | string | 도전과제 제목 |
 | achieveDescription | string | 도전과제 세부 설명 |
 | achieveIcon | string | 도전과제 아이콘 url |
@@ -125,8 +126,9 @@
     id: 3,
     gameName: "Sid Meier's Civilization VI",
     gameId: 289070,
-    achieveName: "NEW_ACHIEVEMENT_4_20",
-    achieveDescription: "플레이어 정부 변경",
+    achieveTag: "NEW_ACHIEVEMENT_4_20",
+    achieveName: "춤 없는 혁명",
+    achieveDescription:"플레이어 정부 변경",
     achieveIcon: "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/289070/c29e93fd82f9033ea2029b866c5bc29f1813d649.jpg",
     start: "2024-07-04T10:04:45.152Z",
     achieveId: 84,
